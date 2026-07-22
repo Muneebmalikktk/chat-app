@@ -1,0 +1,49 @@
+.registerContainer {
+  width: 100vw;
+  height: 100vh;
+  background: red;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--secondary-color);
+}
+.registerContainer form {
+  height: 63%;
+  width: 26%;
+  background-color: rgb(49, 49, 2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+  border-radius: var(--border-radius);
+  background-color: var(--primary-color);
+}
+.password, .email, .name {
+  margin-top: 30px;
+  height: 30px;
+  border-radius: var(--border-radius);
+  width: 75%;
+  background-color: var(--secondary-color);
+  padding-left: 12px;
+  padding-right: 12px;
+}
+.createAccount {
+  color: var(--primary-text-color);
+}
+.createBtn {
+  height: 35px;
+  width: 110px;
+  border-radius: var(--border-radius);
+  background-color: var(--button-color);
+  color: var(--primary-color);
+  margin: 30px;
+}
+
+.error-text {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 4px;
+  /* position: absolute; */
+}

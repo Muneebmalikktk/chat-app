@@ -1,0 +1,33 @@
+.ProfileHeader {
+  width: 100%;
+  height: 150px;
+  background-color: var(--button-hover-color);
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+  border-bottom: 1px solid var(--secondary-color);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: var(--primary-padding);
+}
+.header_profile_userName {
+  color: var(--primary-text-color);
+  margin-left: 4%;
+  color: var(--primary-color);
+}
+
+.header_profile_User_mg {
+  display: inline-block;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background: none;
+}
+
+.header_profile_User_mg img {
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}

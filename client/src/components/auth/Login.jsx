@@ -28,6 +28,7 @@ export default function Register() {
     });
 
     let data = await res.json();
+    console.log(data)
 
     setInput({
       email: "",
@@ -38,7 +39,7 @@ export default function Register() {
   return (
     <div className="registerContainer">
       <form action="" onSubmit={formHandling}>
-        <h3>Login</h3>
+        <h3 className="login">Login</h3>
 
        <input
         placeholder="Email"
@@ -56,7 +57,7 @@ export default function Register() {
           value={input.password}
           onChange={changeHandler}
         />
-        <button type="submit">Login</button>
+        <button type="submit" className="loginBtn">Login</button>
       </form>
     </div>
   );

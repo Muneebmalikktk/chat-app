@@ -2,7 +2,7 @@ const express = require('express');
 const app = express();
 require('dotenv').config({ path: '../.env' });
 const { connectDB } = require('./config/db.js');
-const { register } = require('./route/authRoutes.js')
+const { register } = require('./controllers/auth.controller.js')
 const corsMiddleware = require('./middleware/cors.js')
 const bcrypt = require('bcrypt');
 const port = process.env.PORT;
